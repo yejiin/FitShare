@@ -72,7 +72,7 @@
 import { useStore } from "vuex";
 import { useCookies } from "vue3-cookies";
 export default {
-  name: "Login",
+  name: "FitLogin",
   setup() {
     const store = useStore();
     const { cookies } = useCookies();

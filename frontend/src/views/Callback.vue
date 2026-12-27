@@ -14,6 +14,7 @@ import { useRoute, useRouter } from "vue-router";
 import { useStore } from "vuex";
 import { useCookies } from "vue3-cookies";
 export default {
+  name: "LoginCallback",
   setup() {
     const route = useRoute();
     const router = useRouter();

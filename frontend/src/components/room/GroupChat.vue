@@ -32,7 +32,7 @@ import { reactive, computed, onMounted, watch } from "vue";
 import { useRoute } from "vue-router";
 import { useStore } from "vuex";
 import { useCookies } from "vue3-cookies";
-import Stomp from "stompjs";
+import { Stomp } from "stompjs/lib/stomp";
 import SockJS from "sockjs-client";
 
 export default {

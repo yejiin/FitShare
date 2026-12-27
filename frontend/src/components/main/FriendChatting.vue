@@ -47,7 +47,7 @@
 import { reactive, onMounted } from "vue";
 import { useStore } from "vuex";
 import { useCookies } from "vue3-cookies";
-import Stomp from "stompjs";
+import { Stomp } from "stompjs/lib/stomp";
 import SockJS from "sockjs-client";
 import axios from "../../api/axios";
 

@@ -65,7 +65,7 @@ import { useStore } from 'vuex';
 import axios from '../api/axios';
 
 export default {
-  name: 'Main',
+  name: 'FitMain',
   components: { 
     Navbar,
     Friend,

@@ -102,7 +102,7 @@ import { useStore } from "vuex";
 import axios from "../../api/axios";
 
 export default {
-  name: "Closet",
+  name: "FitCloset",
   components: {},
   props: {
     subscribers: Object,

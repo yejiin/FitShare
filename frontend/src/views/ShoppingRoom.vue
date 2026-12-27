@@ -125,7 +125,7 @@ import { useRouter, useRoute } from "vue-router";
 import { useStore } from "vuex";
 import { OpenVidu } from "openvidu-browser";
 import { useCookies } from "vue3-cookies";
-import Stomp from "stompjs";
+import { Stomp } from "stompjs/lib/stomp";
 import SockJS from "sockjs-client";
 import axios from "../api/axios";
 import PublisherVideo from "@/components/room/PublisherVideo.vue";

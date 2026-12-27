@@ -29,7 +29,7 @@ import { useStore } from 'vuex'
 
 
 export default {
-  name: 'Friend',
+  name: 'FitFriend',
   components: {
     FriendListTab,
     FriendMakeTab,
